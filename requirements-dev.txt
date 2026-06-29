@@ -1,0 +1,5 @@
+# Development/testing dependencies
+-r requirements.txt
+pytest==8.2.2
+ruff==0.4.8
+pip-audit==2.7.3
