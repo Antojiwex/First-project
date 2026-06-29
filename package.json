@@ -1,0 +1,21 @@
+{
+  "name": "first-project",
+  "version": "1.0.0",
+  "description": "A Node.js project with shared utilities for common patterns",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "lint": "eslint src/",
+    "test": "node --test src/**/*.test.js"
+  },
+  "keywords": [],
+  "author": "Antojiwex",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.0"
+  },
+  "devDependencies": {
+    "eslint": "^8.56.0"
+  }
+}
